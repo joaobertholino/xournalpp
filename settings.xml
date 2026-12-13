@@ -172,7 +172,7 @@
     </data>
     <data name="stylus">
       <attribute name="eraserMode" type="string" value="deleteStroke"/>
-      <attribute name="size" type="string" value="thin"/>
+      <attribute name="size" type="string" value="medium"/>
       <attribute name="tool" type="string" value="eraser"/>
     </data>
     <data name="stylus2">
