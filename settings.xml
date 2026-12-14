@@ -14,8 +14,8 @@
   <property name="zoomStep" value="10"/>
   <property name="zoomStepScroll" value="5"/>
   <property name="displayDpi" value="-1"/>
-  <property name="mainWndWidth" value="941"/>
-  <property name="mainWndHeight" value="1012"/>
+  <property name="mainWndWidth" value="960"/>
+  <property name="mainWndHeight" value="1013"/>
   <property name="maximized" value="false"/>
   <property name="showToolbar" value="true"/>
   <property name="showSidebar" value="false"/>
