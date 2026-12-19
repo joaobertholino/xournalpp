@@ -15,8 +15,8 @@
   <property name="zoomStepScroll" value="5"/>
   <property name="displayDpi" value="-1"/>
   <property name="mainWndWidth" value="960"/>
-  <property name="mainWndHeight" value="1013"/>
-  <property name="maximized" value="true"/>
+  <property name="mainWndHeight" value="1006"/>
+  <property name="maximized" value="false"/>
   <property name="showToolbar" value="true"/>
   <property name="showSidebar" value="false"/>
   <property name="sidebarWidth" value="50"/>
@@ -101,7 +101,7 @@
   <property name="preloadPagesAfter" value="5"/>
   <property name="eagerPageCleanup" value="true"/>
   <!--Config for new pages-->
-  <property name="pageTemplate" value="xoj/template&#10;copyLastPageSize=false&#10;copyLastPageSettings=true&#10;size=419.527559x595.275591&#10;backgroundType=graph&#10;backgroundColor=#000000&#10;"/>
+  <property name="pageTemplate" value="xoj/template&#10;copyLastPageSize=false&#10;copyLastPageSettings=true&#10;size=283.460000x481.882000&#10;backgroundType=graph&#10;backgroundColor=#000000&#10;"/>
   <property name="sizeUnit" value="cm"/>
   <property name="audioFolder" value=""/>
   <property name="audioInputDevice" value="-1"/>
@@ -171,12 +171,12 @@
       <attribute name="tool" type="string" value="hand"/>
     </data>
     <data name="stylus">
-      <attribute name="tool" type="string" value="hand"/>
-    </data>
-    <data name="stylus2">
       <attribute name="eraserMode" type="string" value="deleteStroke"/>
       <attribute name="size" type="string" value="thin"/>
       <attribute name="tool" type="string" value="eraser"/>
+    </data>
+    <data name="stylus2">
+      <attribute name="tool" type="string" value="hand"/>
     </data>
     <data name="touch">
       <attribute name="device" type="string" value=""/>
@@ -272,7 +272,7 @@
       <attribute name="size" type="string" value="VERY_FINE"/>
     </data>
     <data name="pen">
-      <attribute name="color" type="hex" value="ffffff"/>
+      <attribute name="color" type="hex" value="000000"/>
       <attribute name="drawingType" type="string" value="default"/>
       <attribute name="fill" type="int" value="0"/>
       <attribute name="fillAlpha" type="int" value="255"/>
