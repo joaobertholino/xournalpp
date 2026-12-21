@@ -14,7 +14,7 @@
   <property name="zoomStep" value="10"/>
   <property name="zoomStepScroll" value="5"/>
   <property name="displayDpi" value="-1"/>
-  <property name="mainWndWidth" value="956"/>
+  <property name="mainWndWidth" value="960"/>
   <property name="mainWndHeight" value="1006"/>
   <property name="maximized" value="false"/>
   <property name="showToolbar" value="true"/>
@@ -122,7 +122,7 @@
   <property name="numIgnoredStylusEvents" value="0"/>
   <property name="inputSystemTPCButton" value="false"/>
   <property name="inputSystemDrawOutsideWindow" value="true"/>
-  <property name="preferredLocale" value="pt_BR"/>
+  <property name="preferredLocale" value=""/>
   <property name="useSpacesForTab" value="false"/>
   <property name="numberOfSpacesForTab" value="4"/>
   <property name="laserPointerFadeOutTime" value="500"/>
